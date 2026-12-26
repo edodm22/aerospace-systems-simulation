@@ -1,0 +1,9 @@
+# macOS
+.DS_Store
+
+# MATLAB and Simulink generated files
+*.asv
+*.autosave
+slprj/
+*.slxc
+*.mex*
